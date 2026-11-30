@@ -40,27 +40,23 @@ The notebooks import a plotting-style helper, `set_style`, which is included her
 
 ## Data
 
-The simulation data are **not** included in this repository. The notebooks expect:
+The simulation data is now included in the repository in the "data/" directory. It does not generally include the "raw" simulation data, but rather the processed data in order to reproduce the figures. The notebooks can directly be executed, and make use of:
 
-- **Simulation outputs** (Gizmo-Simba snapshots, Caesar and AHF halo catalogues, SAG outputs). These are read
-  from absolute paths on the original cluster (`/data20/TheThreeHundred/...`). Edit the path variables at the
-  top of each notebook to point to your copy.
-- **Processed HDF5 files** in the working directory: `HaloID_track_Gizmo7k.hdf5`, `Historic_data_324.hdf5`,
-  `Mgas_sfr_complete_*_comovil.hdf5`, `Mgas_sfr_radius_129.hdf5`, `central_gal_properties_all.hdf5`.
+- **Processed HDF5 files** in the "data" directory: `HaloID_track_Gizmo7k.hdf5`, `Historic_data_324_Gizmo7k.hdf5`,
+  `Mgas_sfr_complete_*_comovil.hdf5`, `Mgas_sfr_aperture_cluster129.hdf5`, `central_galaxy_properties_Gizmo7k.hdf5`.
 - **`data/connectivity_cluster129.hdf5`** (included, < 1 MB): connectivity of all regions, calibration counts of the
   DisPerSE persistence cut, the MDPL2 parent-volume comparison and the Cluster129 skeletons, read by
   `Connectivity.ipynb`.
 - **Digitised observational curves** in `obs/` (`ssa22.csv`, `gn20.csv`, `drc.csv`, `spt.csv`) for the
-  cumulative SFR plot.
-- Output folders `plots/` and `tsz-map/`.
+  cumulative SFR plot. The repository does not include the cumulative SFR data (yet). 
 
 Access to The Three Hundred data can be requested from the collaboration
 (<https://www.nottingham.ac.uk/astronomy/The300/>).
 
+The initial conditions to simulate Cluster129 are publicly available, and can be found at <https://the300.ft.uam.es/MONSTER/>. 
+
 Observational values taken from the literature are listed directly in the notebooks, with their references.
 Some were digitised from published figures (noted in the code). For exact values, use the original papers.
-
-Cosmology: flat ΛCDM with H₀ = 67.8 km s⁻¹ Mpc⁻¹, Ω_m = 0.31, h = 0.678.
 
 ## Citation
 
