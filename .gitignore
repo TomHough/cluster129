@@ -18,3 +18,7 @@ volume_vs_mass.pdf
 # OS
 .DS_Store
 
+!data/*.hdf5
+!data/*.h5
+!data/*.fits
+
