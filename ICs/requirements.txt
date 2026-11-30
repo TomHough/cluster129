@@ -1,0 +1,11 @@
+# Python dependencies to reproduce overdensity_vs_radius_25Mpc.pdf.
+# Install into a fresh virtual environment:
+#     python -m venv .venv
+#     . .venv/bin/activate
+#     pip install -r requirements.txt
+#
+# Developed and tested with Python 3.12 and the exact versions in the trailing
+# comments; the lower bounds are the real constraints.
+numpy>=2.0          # np.trapezoid / general array ops (tested 2.5.2)
+pandas>=1.5         # DataFrame.pivot / quantile / read_csv (tested 3.0.5)
+matplotlib>=3.5     # Agg backend, patheffects, rcParams (tested 3.11.1)
